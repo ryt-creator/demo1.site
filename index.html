@@ -1,1 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mar Alto Portuguese Restaurant | Grill, Seafood & Takeaway in Joburg South</title>
+<meta name="description" content="Authentic Portuguese grill, fresh seafood and takeaway at 43 Augusta Road, Regents Park, Rosettenville, Johannesburg South. Open 7 days, 06:00–22:00. Call 011 435 3484.">
+<meta name="theme-color" content="#1c1917">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        char: { 950: '#171412', 900: '#1c1917', 800: '#26211e', 700: '#352e29' },
+        amber: { brand: '#e9a63a', soft: '#f3c46f' },
+        ember: '#d2481e',
+        cream: '#f4ead7'
+      },
+      fontFamily: {
+        display: ['Fraunces', 'Georgia', 'serif'],
+        sans: ['"DM Sans"', 'system-ui', 'sans-serif']
+      }
+    }
+  }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  body { padding-bottom: calc(4.5rem + env(safe-area-inset-bottom, 0px)); }
+  @media (min-width: 768px) { body { padding-bottom: 0; } }
+  /* Azulejo-inspired tile strip: the one decorative signature */
+  .tiles {
+    height: 18px;
+    background-color: #1c1917;
+    background-image:
+      radial-gradient(circle at 50% 50%, #e9a63a 0 3px, transparent 3.5px),
+      radial-gradient(circle at 0 0, transparent 0 6px, #e9a63a55 6.5px 7.5px, transparent 8px),
+      radial-gradient(circle at 18px 18px, transparent 0 6px, #e9a63a55 6.5px 7.5px, transparent 8px);
+    background-size: 18px 18px;
+  }
+  .leader { flex: 1; border-bottom: 2px dotted rgba(244,234,215,.22); transform: translateY(-5px); min-width: 1rem; }
+  a:focus-visible { outline: 3px solid #f3c46f; outline-offset: 3px; border-radius: 4px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body class="bg-char-900 text-cream font-sans antialiased">
 
+<!-- NAV -->
+<header class="sticky top-0 z-50 bg-char-950/95 backdrop-blur border-b border-white/10" style="padding-top: env(safe-area-inset-top, 0px)">
+  <nav class="max-w-6xl mx-auto flex items-center justify-between gap-3 px-4 h-16" aria-label="Main">
+    <a href="#top" class="font-display font-extrabold text-xl leading-none text-amber-brand">Mar Alto</a>
+    <div class="flex items-center gap-5">
+      <a href="#menu" class="hidden sm:inline text-sm font-medium text-cream/80 hover:text-amber-brand">Menu</a>
+      <a href="#visit" class="hidden sm:inline text-sm font-medium text-cream/80 hover:text-amber-brand">Hours &amp; Location</a>
+      <a href="tel:+27114353484" class="rounded-full bg-amber-brand px-4 py-2 text-sm font-bold text-char-950 hover:bg-amber-soft">Call to Order</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="relative overflow-hidden bg-gradient-to-b from-char-950 via-char-900 to-char-900">
+  <div class="absolute -top-24 -right-24 h-72 w-72 rounded-full bg-ember/20 blur-3xl" aria-hidden="true"></div>
+  <div class="relative max-w-6xl mx-auto px-4 pt-14 pb-16 md:pt-24 md:pb-24">
+    <p class="text-amber-brand font-medium mb-4">Regents Park, Rosettenville &bull; Johannesburg South</p>
+    <h1 class="font-display font-extrabold text-5xl sm:text-6xl md:text-7xl leading-[1.02] max-w-3xl">
+      Flame-grilled the Portuguese way.
+    </h1>
+    <p class="mt-6 max-w-xl text-lg text-cream/75 leading-relaxed">
+      Authentic Portuguese grill, seafood and takeaway. Peri-peri chicken, fresh prawns and proper prego rolls, cooked to order seven days a week.
+    </p>
+    <div class="mt-9 flex flex-col sm:flex-row gap-3 max-w-md sm:max-w-none">
+      <a href="tel:+27114353484" class="inline-flex justify-center items-center rounded-full bg-amber-brand px-7 py-4 font-bold text-char-950 hover:bg-amber-soft">Call Now: 011 435 3484</a>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=43+Augusta+Road,+Regents+Park,+Johannesburg" target="_blank" rel="noopener" class="inline-flex justify-center items-center rounded-full border-2 border-cream/30 px-7 py-4 font-bold hover:border-amber-brand hover:text-amber-brand">Get Directions</a>
+    </div>
+    <p class="mt-6 text-sm text-cream/60">Open every day, 06:00 to 22:00</p>
+  </div>
+  <div class="tiles" aria-hidden="true"></div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="max-w-6xl mx-auto px-4 py-16 md:py-24">
+  <h2 class="font-display font-extrabold text-4xl md:text-5xl">Signature menu</h2>
+  <p class="mt-3 text-cream/70 max-w-xl">Grilled over open flame, basted in our house peri-peri. Ask for extra hot if you dare.</p>
+
+  <div class="mt-12 grid gap-14 lg:grid-cols-3 lg:gap-10">
+
+    <!-- Grill -->
+    <div>
+      <h3 class="font-display font-semibold text-2xl text-amber-brand pb-3 border-b-2 border-amber-brand">Portuguese Grill &amp; Chicken</h3>
+      <dl class="mt-6 space-y-5">
+        <div>
+          <div class="flex items-end gap-2"><dt class="font-medium">Quarter Chicken &amp; Chips</dt><span class="leader"></span><dd class="font-bold text-amber-soft">R79</dd></div>
+          <p class="text-sm text-cream/55 mt-1">Peri-peri basted, with golden chips</p>
+        </div>
+        <div>
+          <div class="flex items-end gap-2"><dt class="font-medium">Half Chicken &amp; Chips</dt><span class="leader"></span><dd class="font-bold text-amber-soft">R125</dd></div>
+          <p class="text-sm text-cream/55 mt-1">Mild, lemon &amp; herb, hot or extra hot</p>
+        </div>
+        <div>
+          <div class="flex items-end gap-2"><dt class="font-medium">Whole Chicken</dt><span class="leader"></span><dd class="font-bold text-amber-soft">R215</dd></div>
+          <p class="text-sm text-cream/55 mt-1">Great for sharing, with a side of chips</p>
+        </div>
+        <div>
+          <div class="flex items-end gap-2"><dt class="font-medium">Chicken Livers &amp; Roll</dt><span class="leader"></span><dd class="font-bold text-amber-soft">R69</dd></div>
+          <p class="text-sm text-cream/55 mt-1">Pan-fried in peri-peri and garlic</p>
+        </div>
+        <div>
+          <div class="flex items-end gap-2"><dt class="font-medium">Portuguese Sausage &amp; Chips</dt><span class="leader"></span><dd class="font-bold text-amber-soft">R85</dd></div>
+          <p class="text-sm text-cream/55 mt-1">Grilled chouriço-style sausage</p>
+        </div>
+        <div>
+          <div class="flex items-end gap-2"><dt class="font-medium">Mixed Grill Platter</dt><span class="leader"></span><dd class="font-bold text-amber-soft">R175</dd></div>
+          <p class="text-sm text-cream/55 mt-1">Chicken, sausage, ribs and chips</p>
+        </div>
+      </dl>
+    </div>
+
+    <!-- Seafood -->
+    <div>
+      <h3 class="font-display font-semibold text-2xl text-amber-brand pb-3 border-b-2 border-amber-brand">Fresh Seafood</h3>
+      <dl class="mt-6 space-y-5">
+        <div>
+          <div class="flex items-end gap-2"><dt class="font-medium">Grilled Hake &amp; Chips</dt><span class="leader"></span><dd class="font-bold text-amber-soft">R95</dd></div>
+          <p class="text-sm text-cream/55 mt-1">Lemon butter or peri-peri</p>
+        </div>
+        <div>
+          <div class="flex items-end gap-2"><dt class="font-medium">Calamari &amp; Rice</dt><span class="leader"></span><dd class="font-bold text-amber-soft">R125</dd></div>
+          <p class="text-sm text-cream/55 mt-1">Tender calamari, grilled or fried</p>
+        </div>
+        <div>
+          <div class="flex items-end gap-2"><dt class="font-medium">Peri-Peri Prawns (6)</dt><span class="leader"></span><dd class="font-bold text-amber-soft">R195</dd></div>
+          <p class="text-sm text-cream/55 mt-1">With garlic butter and rice</p>
+        </div>
+        <div>
+          <div class="flex items-end gap-2"><dt class="font-medium">Mussels in Garlic Sauce</dt><span class="leader"></span><dd class="font-bold text-amber-soft">R110</dd></div>
+          <p class="text-sm text-cream/55 mt-1">Served with fresh Portuguese roll</p>
+        </div>
+        <div>
+          <div class="flex items-end gap-2"><dt class="font-medium">Seafood Platter for Two</dt><span class="leader"></span><dd class="font-bold text-amber-soft">R340</dd></div>
+          <p class="text-sm text-cream/55 mt-1">Prawns, calamari, hake, rice and chips</p>
+        </div>
+      </dl>
+    </div>
+
+    <!-- Prego -->
+    <div>
+      <h3 class="font-display font-semibold text-2xl text-amber-brand pb-3 border-b-2 border-amber-brand">Prego Rolls &amp; Combos</h3>
+      <dl class="mt-6 space-y-5">
+        <div>
+          <div class="flex items-end gap-2"><dt class="font-medium">Steak Prego Roll</dt><span class="leader"></span><dd class="font-bold text-amber-soft">R75</dd></div>
+          <p class="text-sm text-cream/55 mt-1">Garlic-marinated steak on a fresh roll</p>
+        </div>
+        <div>
+          <div class="flex items-end gap-2"><dt class="font-medium">Chicken Prego Roll</dt><span class="leader"></span><dd class="font-bold text-amber-soft">R65</dd></div>
+          <p class="text-sm text-cream/55 mt-1">Peri-peri chicken strips, lettuce and sauce</p>
+        </div>
+        <div>
+          <div class="flex items-end gap-2"><dt class="font-medium">Prego Roll &amp; Chips</dt><span class="leader"></span><dd class="font-bold text-amber-soft">R89</dd></div>
+          <p class="text-sm text-cream/55 mt-1">Steak or chicken, with a cooldrink on request</p>
+        </div>
+        <div>
+          <div class="flex items-end gap-2"><dt class="font-medium">Chicken &amp; Prawn Combo</dt><span class="leader"></span><dd class="font-bold text-amber-soft">R210</dd></div>
+          <p class="text-sm text-cream/55 mt-1">Half chicken, 4 prawns and chips</p>
+        </div>
+        <div>
+          <div class="flex items-end gap-2"><dt class="font-medium">Family Feast Combo</dt><span class="leader"></span><dd class="font-bold text-amber-soft">R320</dd></div>
+          <p class="text-sm text-cream/55 mt-1">Whole chicken, 4 prego rolls and large chips</p>
+        </div>
+      </dl>
+    </div>
+  </div>
+
+  <p class="mt-14 rounded-lg border border-amber-brand/40 bg-char-800 px-5 py-4 text-sm text-cream/80">
+    Prices subject to in-store menu — call <a href="tel:+27114353484" class="font-bold text-amber-brand underline underline-offset-2">011 435 3484</a> for daily specials &amp; takeaways.
+  </p>
+</section>
+
+<!-- WHY LOCALS LOVE -->
+<section class="bg-char-800 border-y border-white/10">
+  <div class="max-w-6xl mx-auto px-4 py-16 md:py-24">
+    <h2 class="font-display font-extrabold text-4xl md:text-5xl max-w-2xl">Why locals love Mar Alto</h2>
+    <div class="mt-12 grid gap-x-12 gap-y-10 md:grid-cols-2">
+      <div class="border-l-4 border-ember pl-5">
+        <h3 class="font-display font-semibold text-2xl">Freshly grilled peri-peri</h3>
+        <p class="mt-2 text-cream/70 leading-relaxed">Marinated, flame-grilled and basted to order, so it reaches your table hot and full of flavour.</p>
+      </div>
+      <div class="border-l-4 border-amber-brand pl-5">
+        <h3 class="font-display font-semibold text-2xl">Generous portions</h3>
+        <p class="mt-2 text-cream/70 leading-relaxed">Plates that fill you up at fair neighbourhood prices. Nobody leaves hungry.</p>
+      </div>
+      <div class="border-l-4 border-amber-brand pl-5">
+        <h3 class="font-display font-semibold text-2xl">Sit-down &amp; fast takeaway</h3>
+        <p class="mt-2 text-cream/70 leading-relaxed">Settle in for a relaxed meal or phone ahead and collect. Your order is ready when you arrive.</p>
+      </div>
+      <div class="border-l-4 border-ember pl-5">
+        <h3 class="font-display font-semibold text-2xl">Open 7 days, 6AM to 10PM</h3>
+        <p class="mt-2 text-cream/70 leading-relaxed">Early breakfast, long lunches and late dinners. We're open when you're hungry.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section id="visit" class="max-w-6xl mx-auto px-4 py-16 md:py-24">
+  <div class="rounded-2xl bg-char-800 border border-amber-brand/30 overflow-hidden">
+    <div class="tiles" aria-hidden="true"></div>
+    <div class="p-6 md:p-12 grid gap-10 md:grid-cols-2">
+      <div>
+        <h2 class="font-display font-extrabold text-4xl">Hours, location &amp; contact</h2>
+        <address class="mt-6 not-italic text-lg leading-relaxed text-cream/85">
+          <span class="font-bold text-cream">Mar Alto Portuguese Restaurant</span><br>
+          43 Augusta Road, Regents Park,<br>
+          Rosettenville, Johannesburg South
+        </address>
+        <p class="mt-5">
+          <a href="tel:+27114353484" class="font-display font-extrabold text-3xl text-amber-brand hover:text-amber-soft">011 435 3484</a>
+        </p>
+      </div>
+      <div class="flex flex-col justify-between gap-8">
+        <div>
+          <h3 class="font-display font-semibold text-xl">Opening hours</h3>
+          <div class="mt-3 flex items-end gap-2 text-lg">
+            <span>Monday – Sunday</span><span class="leader"></span><span class="font-bold text-amber-soft">06:00 – 22:00</span>
+          </div>
+          <p class="mt-2 text-sm text-cream/60">Open every day, including weekends.</p>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <a href="https://www.google.com/maps/dir/?api=1&destination=43+Augusta+Road,+Regents+Park,+Johannesburg" target="_blank" rel="noopener" class="inline-flex justify-center items-center rounded-full bg-amber-brand px-7 py-4 font-bold text-char-950 hover:bg-amber-soft">Get Directions</a>
+          <a href="tel:+27114353484" class="inline-flex justify-center items-center rounded-full border-2 border-cream/30 px-7 py-4 font-bold hover:border-amber-brand hover:text-amber-brand">Call to Order</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="border-t border-white/10 bg-char-950 py-8 text-center text-sm text-cream/50 px-4">
+  <p>&copy; <span id="yr">2026</span> Mar Alto Portuguese Restaurant. 43 Augusta Road, Regents Park, Johannesburg South.</p>
+</footer>
+
+<!-- MOBILE STICKY BAR -->
+<div class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-char-950/95 backdrop-blur border-t border-white/10 px-3 pt-3 grid grid-cols-2 gap-3" style="padding-bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px))">
+  <a href="tel:+27114353484" class="flex justify-center items-center rounded-full bg-amber-brand py-3 font-bold text-char-950">Call to Order</a>
+  <a href="https://www.google.com/maps/dir/?api=1&destination=43+Augusta+Road,+Regents+Park,+Johannesburg" target="_blank" rel="noopener" class="flex justify-center items-center rounded-full border-2 border-cream/30 py-3 font-bold">Directions</a>
+</div>
+
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
